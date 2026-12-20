@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Cache des réponses LLM
+.cache/
+
+# Divers
+.idea/
+.vscode/
+*.zip
