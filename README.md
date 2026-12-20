@@ -1,4 +1,4 @@
-# Matchy+ — Moteur de matching IA (test PFE-AI-06)
+# Moteur de matching IA 
 
 Un client écrit son besoin (français, darija en lettres latines, mélange, fautes, sans nommer le métier) ;
 le moteur renvoie les **5 meilleurs prestataires pertinents, disponibles et proches**, avec un score sur 100,
