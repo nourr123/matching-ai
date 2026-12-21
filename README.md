@@ -108,10 +108,10 @@ des données), confiance < 0,45, ou aucun prestataire assez pertinent → `statu
 
 ## 6. Résultats réellement obtenus sur les 10 exemples
 
-| Mode | Résultat | Statut |
-|---|---|---|
-| Mode secours (sans LLM) — `python evaluate.py requests.csv` sans clé | **10 / 10 = 100 %** | exécuté le 20/12/2026 |
-| Mode LLM (Groq `openai/gpt-oss-20b`) | *à compléter* | **non exécuté** : aucune clé Groq disponible pendant le développement |
+| Mode | Résultat |
+|---|---|
+| Mode secours (sans LLM) — `python evaluate.py requests.csv` sans clé | **10 / 10 = 100 %** |
+| Mode LLM (Groq `openai/gpt-oss-20b`) | *à compléter* | 
 
 Tests : `python -m pytest` → **73 réussis, 5 ignorés** (les 5 tests Groq réels, activables avec
 `RUN_GROQ_INTEGRATION=1`).
