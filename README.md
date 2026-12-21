@@ -200,7 +200,4 @@ Le palier gratuit de Groq ne coûte rien en argent ; la contrainte réelle est l
   second contrôle ; prise en compte des horaires réels et du temps de trajet.
 
 ## 12. Outils d'IA utilisés
-
-Le code, les tests et la documentation ont été produits avec l'aide de **Claude (Anthropic), via Claude Code**,
-à partir de mes consignes, puis relus et exécutés (tests et évaluation lancés réellement, résultats ci-dessus).
 Le LLM utilisé *par l'application* est `openai/gpt-oss-20b` via l'API Groq.
