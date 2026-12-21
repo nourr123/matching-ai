@@ -5,7 +5,6 @@ le moteur renvoie les **5 meilleurs prestataires pertinents, disponibles et proc
 la distance en km et, pour chacun, **une phrase d'explication générée par un LLM** sans invention.
 S'il n'existe aucun prestataire adapté (ex. vétérinaire), il le dit.
 
-> Explications détaillées en français : **`DOCUMENTATION_COMPLETE_FR.pdf`** (dossier complet, 39 pages) et `EXPLICATIONS_FR.md`.
 
 ## 1. Technologies
 
